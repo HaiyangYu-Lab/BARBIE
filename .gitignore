@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+results/
+dominance/
+saved_models/
+*.log
+.ipynb_checkpoints/
+
+# Local configuration and private assets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.ssh/
+.claude/
+.codex/
+.opencode/
+.aris/
+*.pth
+*.pt
+*.ckpt
